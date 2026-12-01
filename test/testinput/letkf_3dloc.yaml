@@ -63,6 +63,7 @@ background:
       - smois
       - tslb
       - pressure_p
+      - mole_fraction_of_ozone_in_air
       stream name: background
       #state variables: [air_temperature, water_vapor_mixing_ratio_wrt_moist_air, eastward_wind, northward_wind, air_pressure_at_surface]
       filename: Data/480km/bg/ensemble/mem%mem%/mpasout.2018-04-15_00.00.00.nc

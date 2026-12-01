@@ -340,10 +340,6 @@ subroutine changevar(self, geom, xm, xg)
           call xm%get('w', ptrr2_a)
           call geom%full_to_half(ptrr2_a(:,1:nCells), gdata%r2%array(:,1:nCells), nCells)
 
-        case ( var_oz ) !-mole_fraction_of_ozone_in_air :TODO: not directly available from MPAS
-          !call xm%get('mole_fraction_of_ozone_in_air', mdata)
-          gdata%r2%array(:,1:nCells) = MPAS_JEDI_ZERO_kr !mdata%r2%array(:,1:nCells)
-
         case ( var_co2 ) !-mole_fraction_of_carbon_dioxide_in_air :TODO: not directly available from MPAS
           !call xm%get('mole_fraction_of_carbon_dioxide_in_air', mdata)
           gdata%r2%array(:,1:nCells) = MPAS_JEDI_CO2 !mdata%r2%array(:,1:nCells)

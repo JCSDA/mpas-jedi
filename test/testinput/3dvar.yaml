@@ -57,6 +57,7 @@ cost function:
     - tslb
     - pressure_p
     - cldfrac
+    - mole_fraction_of_ozone_in_air
     filename: "./Data/480km/bg/mpasout.2018-04-15_00.00.00.nc"
     date: &analysisdate '2018-04-15T00:00:00Z'
   background error:

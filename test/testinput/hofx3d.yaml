@@ -41,6 +41,7 @@ state:
   - smois
   - tslb
   - cldfrac
+  - mole_fraction_of_ozone_in_air
   filename: "./Data/480km/bg/mpasout.2018-04-15_00.00.00.nc"
   date: '2018-04-15T00:00:00Z'
 observations:
@@ -228,7 +229,7 @@ observations:
           type: H5File
           obsfile: Data/os/obsout_hofx3d_iasi_metop-a.nc4
       simulated variables: [brightnessTemperature]
-      channels: &iasi_metop-a_channels 16,29,32,35,38,41,44
+      channels: &iasi_metop-a_channels 16,29,32,35,38,41,44,1585
     obs operator:
       <<: *crtmobsoper
       Absorbers: [H2O,O3,CO2]
@@ -248,7 +249,7 @@ observations:
         channels: *iasi_metop-a_channels
         options:
           channels: *iasi_metop-a_channels
-          use_flag: &use_flag_list [1,-1,-1,-1,1,-1,-1]
+          use_flag: &use_flag_list [1,-1,-1,-1,1,-1,-1,1]
           use_flag_clddet: *use_flag_list
           obserr_dtempf: [0.50,2.00,4.00,2.00,4.00]
       maxvalue: 1.0e-12
