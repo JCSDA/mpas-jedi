@@ -64,6 +64,7 @@ list( APPEND mpasjedi_src_files
     State/mpas_state_mod.F90
     Tlm/Tlm.cc
     Tlm/Tlm.h
+    Traits.cc
     Traits.h
     VariableChange/VariableChange.cc
     VariableChange/VariableChange.h

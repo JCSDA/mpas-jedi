@@ -39,7 +39,6 @@ class Model: public util::Printable,
              private util::ObjectCounter<Model> {
  public:
   static const std::string classname() {return "mpas::Model";}
-  static std::vector<std::string> names() {return {"MPAS"};}
 
   Model(const Geometry &, const eckit::Configuration &);
   ~Model();
