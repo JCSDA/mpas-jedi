@@ -1,0 +1,24 @@
+# 2 ensemble task groups of 2 tasks each (ctest runs on 4), holding 2 of the 4 members each.
+# The geometry is built on one group's 2 tasks.
+geometry:
+  nml_file: "./Data/480km/namelist.atmosphere_2018041500"
+  streams_file: "./Data/480km/streams.atmosphere"
+ensemble interfaces test:
+  ensemble tasks: 2
+  members: 4
+  state:
+    state variables:
+    - air_temperature
+    - water_vapor_mixing_ratio_wrt_moist_air
+    - eastward_wind
+    - northward_wind
+    - air_pressure_at_surface
+    filename: "./Data/480km/bg/mpasout.2018-04-15_00.00.00.nc"
+    date: &date '2018-04-15T00:00:00Z'
+  increment variables:
+  - air_temperature
+  - eastward_wind
+  - northward_wind
+  - air_pressure_at_surface
+  date: *date
+  tolerance: 1.0e-12

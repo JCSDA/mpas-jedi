@@ -105,6 +105,7 @@ list( APPEND mpas_testinput
   testinput/eda_3dhybrid_2.yaml
   testinput/eda_3dhybrid_3.yaml
   testinput/eda_3dhybrid_4.yaml
+  testinput/ensemble_interfaces.yaml
   testinput/enshofx.yaml
   testinput/enshofx_1.yaml
   testinput/enshofx_2.yaml
@@ -706,6 +707,7 @@ if( NOT ${RECALIBRATE_CTEST_REFS} STREQUAL "ON" )
     add_mpasjedi_unit_test( CLASS State           YAMLFILE state )
     add_mpasjedi_unit_test( CLASS Model           YAMLFILE model )
     add_mpasjedi_unit_test( CLASS Increment       YAMLFILE increment )
+    add_mpasjedi_unit_test( CLASS EnsembleInterfaces YAMLFILE ensemble_interfaces NPE 4 )
     add_mpasjedi_unit_test( CLASS ErrorCovariance YAMLFILE errorcovariance )
     add_mpasjedi_unit_test( CLASS LinVarCha       YAMLFILE linvarcha )
     add_mpasjedi_unit_test( CLASS GeometryIterator YAMLFILE geometry_iterator_2d NPE 2 )
