@@ -8,7 +8,7 @@
 ################################################################################
 
 cmake_minimum_required( VERSION 3.23 )
-project( mpasjedi VERSION 3.1.0 LANGUAGES C CXX Fortran )
+project( mpasjedi VERSION 4.1.0 LANGUAGES C CXX Fortran )
 
 ## Ecbuild integration
 find_package( ecbuild 3.3.2 REQUIRED )
@@ -65,10 +65,10 @@ endif()
 
 find_package( rttov 12.1.0 QUIET )
 find_package( ropp-ufo QUIET )
-find_package( oops 1.10.0 REQUIRED )
-find_package( saber 1.10.0 REQUIRED )
-find_package( ioda 2.9.0 REQUIRED )
-find_package( ufo 1.10.0 REQUIRED )
+find_package( oops 1.14.0 REQUIRED )
+find_package( saber 1.14.0 REQUIRED )
+find_package( ioda 2.13.0 REQUIRED )
+find_package( ufo 1.14.0 REQUIRED )
 
 ## Sources
 add_subdirectory( src )
