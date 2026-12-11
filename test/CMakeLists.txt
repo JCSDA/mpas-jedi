@@ -1071,12 +1071,16 @@ add_mpasjedi_application_test(
     APPLICATION enkf
     ${RECALIBRATE})
 
-if(CMAKE_CXX_COMPILER_ID MATCHES "GNU" AND
-        CMAKE_CXX_COMPILER_VERSION VERSION_GREATER_EQUAL "11" AND CMAKE_CXX_COMPILER_VERSION VERSION_LESS "13")
+# don't run lgetkf_height_vloc when building with gcc version 13
+if(CMAKE_CXX_COMPILER_ID MATCHES "GNU")
+string(REGEX REPLACE "^([0-9]+)\\..*" "\\1" CXX_VERSION_MAJOR "${CMAKE_CXX_COMPILER_VERSION}")
+if(CXX_VERSION_MAJOR VERSION_GREATER_EQUAL "11" AND
+        NOT CXX_VERSION_MAJOR VERSION_EQUAL "13")
 add_mpasjedi_application_test(
     NAME lgetkf_height_vloc
     APPLICATION enkf
     ${RECALIBRATE})
+endif()
 endif()
 
 # subset of APPLICATION tests with comparison to reference output on multiple PE's
