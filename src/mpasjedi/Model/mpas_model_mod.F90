@@ -89,7 +89,6 @@ subroutine model_setup(self, geom, f_conf)
 
 !   type(fckit_mpi_comm) :: f_comm
    
-   call fckit_log%info('===> model_setup')
 #define ModelMPAS_setup
 #ifdef ModelMPAS_setup
    self % corelist => geom % corelist
@@ -166,9 +165,7 @@ subroutine model_delete(self)
    type(mpas_model) :: self
 
    ! For now, all the structure is hold by geom
-   call fckit_log%info('===> model_delete')
 !   if ((associated(self % corelist)).and.(associated(self % domain))) then
-!      call fckit_log%debug('===> delete model corelist and domain')
 !      call mpas_timer_set_context( self % domain )
 !      call mpas_finalize(self % corelist, self % domain)
 !   end if
@@ -200,8 +197,6 @@ subroutine model_prepare_integration(self, jedi_state)
    type (MPAS_Time_Type) :: startTime, stopTime, nowTime
    type (MPAS_Timeinterval_Type) ::  runDuration
    type (MPAS_Alarm_type), pointer :: alarmPtr
-
-   call fckit_log%info('===> model_prepare_integration')
 
    !--------------------------
    ! GD: the present design relies on the hypothesis that we run
@@ -339,8 +334,6 @@ subroutine model_prepare_integration_ad(self, inc)
    type(mpas_model)  :: self
    type(mpas_fields) :: inc
 
-   call fckit_log%info ('===> model_prepare_integration_ad')
-
 end subroutine model_prepare_integration_ad
 
 ! ------------------------------------------------------------------------------
@@ -350,8 +343,6 @@ subroutine model_prepare_integration_tl(self, inc)
    implicit none
    type(mpas_model)  :: self
    type(mpas_fields) :: inc
-
-   call fckit_log%info ('===> model_prepare_integration_tl')
 
 end subroutine model_prepare_integration_tl
 
@@ -366,8 +357,6 @@ subroutine model_propagate(self, jedi_state)
    type (mpas_pool_type), pointer :: state, diag, mesh
    real (kind=kind_real) :: dt
    integer :: itimestep, isub
-
-   call fckit_log%info ('===> model_propagate')
 
    ! Get state, diag, and mesh from domain
    call mpas_pool_get_subpool(self % domain % blocklist % structs, 'state', state)
@@ -405,7 +394,6 @@ subroutine model_propagate_ad(self, inc, traj)
    type(mpas_model)      :: self
    type(mpas_fields)     :: inc
    type(mpas_trajectory) :: traj
-   call fckit_log%info ('===> model_propagate_ad')
 end subroutine model_propagate_ad
 
 ! ------------------------------------------------------------------------------
@@ -415,7 +403,6 @@ subroutine model_propagate_tl(self, inc, traj)
    type(mpas_model)      :: self
    type(mpas_fields)     :: inc
    type(mpas_trajectory) :: traj
-   call fckit_log%info ('===> model_propagate_tl')
 end subroutine model_propagate_tl
 
 ! ------------------------------------------------------------------------------
@@ -427,7 +414,6 @@ subroutine model_prop_traj(self, jedi_state, traj)
    type(mpas_fields)     :: jedi_state
    type(mpas_trajectory) :: traj
 
-   call fckit_log%info ('===> model_prop_traj in mpas_model_mod.F90')
    call set_traj(traj,jedi_state)
 
 end subroutine model_prop_traj
@@ -438,8 +424,6 @@ subroutine model_wipe_traj(traj)
 
    implicit none
    type(mpas_trajectory) :: traj
-
-   call fckit_log%info ('===> model_wipe_traj')
 
 end subroutine model_wipe_traj
 

@@ -10,7 +10,6 @@
 #include <map>
 #include <ostream>
 #include <string>
-#include <vector>
 
 #include "mpasjedi/Fortran.h"
 #include "mpasjedi/Geometry/Geometry.h"
@@ -34,7 +33,6 @@ class Tlm: public util::Printable,
            private util::ObjectCounter<Tlm> {
  public:
   static const std::string classname() {return "mpas::Tlm";}
-  static std::vector<std::string> names() {return {"MPASTLM"};}
 
   Tlm(const Geometry &, const eckit::Configuration &);
   ~Tlm();

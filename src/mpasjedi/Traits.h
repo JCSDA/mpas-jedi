@@ -19,7 +19,6 @@
 #include "mpasjedi/ModelBias/ModelBiasIncrement.h"
 #include "mpasjedi/ModelData/ModelData.h"
 #include "mpasjedi/State/State.h"
-#include "mpasjedi/Tlm/Tlm.h"
 #include "mpasjedi/VariableChange/VariableChange.h"
 #include "ufo/obslocalization/ObsLocalization.h"
 
@@ -38,8 +37,6 @@ struct Traits {
   typedef mpas::Increment            Increment;
   typedef mpas::State                State;
 
-  typedef mpas::Tlm                  LinearModel;
-
   typedef mpas::ModelBias            ModelAuxControl;
   typedef mpas::ModelBiasIncrement   ModelAuxIncrement;
   typedef mpas::ModelBiasCovariance  ModelAuxCovariance;
@@ -53,6 +50,7 @@ struct Traits {
   typedef ufo::ObsLocalization<GeometryIterator>   ObsLocalization;
 
   static void registerModels();
+  static void registerLinearModels();
   static void registerNorms() {}
 };
 
