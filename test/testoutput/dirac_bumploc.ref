@@ -9,20 +9,20 @@ Fld=5  Min=0.0000000000000000e+00, Max=0.0000000000000000e+00, RMS=0.00000000000
 Covariance(ensemble) * Increment:
   Valid time: 2018-04-15T00:00:00Z
   Resolution: nCellsGlobal = 2562, nFields = 5
-Fld=1  Min=-5.8528486257269294e-02, Max=7.4724642919061668e-02, RMS=9.7625686070338974e-04 : air_temperature
-Fld=2  Min=-2.6045265403852337e-05, Max=1.2873547207734043e-04, RMS=1.2699016855669805e-06 : water_vapor_mixing_ratio_wrt_moist_air
-Fld=3  Min=-1.5034610089835235e-02, Max=1.2979309122571853e-01, RMS=1.8368958667670243e-03 : eastward_wind
-Fld=4  Min=-3.9645268483471788e-02, Max=1.1112262811459217e-01, RMS=1.4057029924952691e-03 : northward_wind
-Fld=5  Min=-5.5002688254857848e+00, Max=3.1956276335964935e+00, RMS=1.6399908209187225e-01 : air_pressure_at_surface
+Fld=1  Min=-7.4447985065302258e-02, Max=8.7333989529457215e-02, RMS=1.6639517775263978e-03 : air_temperature
+Fld=2  Min=-4.8191716430126101e-05, Max=1.9075347712444187e-04, RMS=2.1055155664212057e-06 : water_vapor_mixing_ratio_wrt_moist_air
+Fld=3  Min=-1.7105581788729279e-01, Max=1.6799574045971222e-01, RMS=3.7374316678716346e-03 : eastward_wind
+Fld=4  Min=-8.0169644220451336e-02, Max=1.2987392192368638e-01, RMS=2.9587141502005333e-03 : northward_wind
+Fld=5  Min=-6.4284070321283426e+00, Max=6.5958406084525860e+00, RMS=3.9103487621558158e-01 : air_pressure_at_surface
 Localization(ensemble_localization) diagnostics:
 - Localization at zero separation:
   + Value for variable air_temperature, subwindow 0, at (longitude, latitude, vertical index) point (-102.95294, 26.56505, 6): 1.0000000000000002e+00
-  + Value for variable eastward_wind, subwindow 0, at (longitude, latitude, vertical index) point (130.11183, 30.31012, 4): 1.0000000000000000e+00
+  + Value for variable eastward_wind, subwindow 0, at (longitude, latitude, vertical index) point (130.11183, 30.31012, 4): 1.0000000000000002e+00
 Localization(ensemble) * Increment:
   Valid time: 2018-04-15T00:00:00Z
   Resolution: nCellsGlobal = 2562, nFields = 5
-Fld=1  Min=0.0000000000000000e+00, Max=1.0000000000000002e+00, RMS=2.4526560004504018e-02 : air_temperature
-Fld=2  Min=0.0000000000000000e+00, Max=1.0000000000000002e+00, RMS=2.4526560004504018e-02 : water_vapor_mixing_ratio_wrt_moist_air
-Fld=3  Min=0.0000000000000000e+00, Max=1.0000000000000002e+00, RMS=2.4526560004504018e-02 : eastward_wind
-Fld=4  Min=0.0000000000000000e+00, Max=1.0000000000000002e+00, RMS=2.4526560004504018e-02 : northward_wind
-Fld=5  Min=0.0000000000000000e+00, Max=1.0000000000000002e+00, RMS=5.6736168459599091e-02 : air_pressure_at_surface
+Fld=1  Min=0.0000000000000000e+00, Max=1.0000000000000002e+00, RMS=5.4873171972874217e-02 : air_temperature
+Fld=2  Min=0.0000000000000000e+00, Max=1.0000000000000002e+00, RMS=5.4873171972874217e-02 : water_vapor_mixing_ratio_wrt_moist_air
+Fld=3  Min=0.0000000000000000e+00, Max=1.0000000000000002e+00, RMS=5.4873171972874217e-02 : eastward_wind
+Fld=4  Min=0.0000000000000000e+00, Max=1.0000000000000002e+00, RMS=5.4873171972874217e-02 : northward_wind
+Fld=5  Min=0.0000000000000000e+00, Max=1.0000000000000002e+00, RMS=1.2872372256997783e-01 : air_pressure_at_surface
